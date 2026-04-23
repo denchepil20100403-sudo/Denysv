@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Форма</title>
+</head>
+<body>
+
+<form id="myForm">
+  <label for="surname">Прізвище:</label><br>
+  <input type="text" id="surname" name="surname"><br><br>
+
+<form id="myForm">
+  <label for="name">Ім'я:</label><br>
+  <input type="text" id="name" name="name"><br><br>
+  
+  <label>Вибір тварини:</label><br>
+  <input type="radio" id="cat" name="animal" value="cat">
+  <label for="cat">Кіт</label><br>
+  <input type="radio" id="dog" name="animal" value="dog">
+  <label for="dog">Собака</label><br>
+  <input type="radio" id="bird" name="animal" value="bird">
+  <label for="bird">Птах</label><br>
+  <input type="radio" id="fish" name="animal" value="fish">
+  <label for="fish">Риба</label><br>
+  <input type="radio" id="elephan" name="animal" value="elephan">
+  <label for="elephan">Слон</label><br>
+  <input type="radio" id="giraffe" name="animal" value="giraffe">
+  <label for="giraffe">Жираф</label><br>
+  <input type="radio" id="cougar" name="animal" value="cougar">
+  <label for="cougar">Пума</label><br>
+  
+  <label for="workplace">Місце роботи:</label><br>
+  <select id="workplace" name="workplace">
+    <option value="office">Офіс</option>
+    <option value="home">Домашні умови</option>
+    <option value="field">Поле</option>
+    <option value="forest">Ліс</option>
+<option value="savanna">Савана</option>
+<option value="theforest">The Forest</option>
+  </select><br><br>
+  
+  <input type="checkbox" id="consent" name="consent">
+  <label for="consent">Згоден/на з обробку даних</label><br><br>
+  
+  <button type="button" onclick="resetForm()">Очистити форму</button>
+  <button type="submit">Надіслати</button>
+</form>
+
+<script>
+  function resetForm() {
+    document.getElementById("myForm").reset();
+  }
+</script>
+
+</body>
+</html>
